@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Malu — Voice Bookkeeping on WhatsApp",
+  "short_name": "Malu",
+  "description": "AI voice and chat bookkeeping on WhatsApp.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
